@@ -1,0 +1,99 @@
+/* =====================================================================
+   Icon system - Font Awesome Free 6.7.2 (vendored).
+   Fonts: SIL OFL 1.1. Icons: CC BY 4.0. https://fontawesome.com/license/free
+   ===================================================================== */
+
+@font-face {
+  font-family: 'Font Awesome 6 Free';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('../vendor/fonts/fa-solid-900.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Font Awesome 6 Brands';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../vendor/fonts/fa-brands-400.woff2') format('woff2');
+}
+
+/* Four add buttons instead of three - lay them out 2 x 2. */
+.add-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.layer-thumb.icon { color: #f3e8ff; background: linear-gradient(145deg, #6d3aa8, #43246b); }
+.type-badge.icon { background: linear-gradient(145deg, #7a44bd, #472a72); }
+
+/* ---------- Icon picker ---------- */
+
+.icon-modal { width: min(760px, 95vw); }
+.icon-toolbar { margin-bottom: 10px; }
+.icon-toolbar input[type="search"] {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: #0c1119;
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  outline: none;
+}
+.icon-toolbar input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,123,255,.15); }
+
+.icon-filter { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.icon-filter button {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #10151e;
+  color: var(--muted);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .12s, color .12s, border-color .12s;
+}
+.icon-filter button:hover { color: var(--text); border-color: #3a4b6a; }
+.icon-filter button.active { color: #fff; background: var(--accent); border-color: transparent; }
+
+.icon-scroll { max-height: 54vh; overflow-y: auto; padding-right: 6px; }
+.icon-group-label {
+  font-size: 9.5px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin: 14px 0 8px;
+}
+.icon-group-label:first-child { margin-top: 2px; }
+.icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 6px; }
+.icon-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 9px 4px 7px;
+  min-height: 68px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: #0f141d;
+  color: var(--text);
+  cursor: pointer;
+  transition: background .12s, border-color .12s, transform .12s;
+}
+.icon-cell:hover { background: #17202d; border-color: #3a4b6a; transform: translateY(-1px); }
+.icon-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.icon-cell .fa-glyph { font-size: 21px; line-height: 1; color: #cfe0ff; }
+.icon-cell .icon-name {
+  max-width: 100%;
+  font-size: 9px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.icon-empty { color: var(--muted); font-size: 12px; padding: 26px 4px; text-align: center; }
+
+/* The chosen icon inside the Inspector header badge / layer list. */
+.type-badge.icon .fa-glyph, .layer-thumb.icon .fa-glyph { font-size: 15px; line-height: 1; }

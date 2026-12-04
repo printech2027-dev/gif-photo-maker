@@ -1,0 +1,15 @@
+Icons: Font Awesome Free 6.7.2
+https://fontawesome.com
+
+The icon glyphs in js/icons.js and the webfonts fa-solid-900.woff2 / fa-brands-400.woff2 are from
+Font Awesome Free, used under its free licences:
+
+  * Icons:        CC BY 4.0  (https://creativecommons.org/licenses/by/4.0/)
+  * Fonts:        SIL Open Font License 1.1  (https://scripts.sil.org/OFL)
+  * Code:         MIT License
+
+Full licence text and attribution guidance:
+  https://fontawesome.com/license/free
+
+Icon names are generated from the Font Awesome Free metadata and are used here purely as a local,
+offline icon picker. No Font Awesome Pro assets are included.
